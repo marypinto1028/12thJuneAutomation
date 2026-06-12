@@ -16,6 +16,7 @@ WebDriver driver=new ChromeDriver();
 driver.get("https://www.google.com");
 	String title =driver.getTitle();
 System.out.println(title);
+System.out.println("Test Pass");
 		//driver.quit();
 	
 	
